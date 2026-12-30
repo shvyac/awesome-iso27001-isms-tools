@@ -74,6 +74,8 @@
 - [umarmusman/ISO27001_Compliance_Document_Templates](https://github.com/umarmusman/ISO27001_Compliance_Document_Templates) ![](https://shvyac.github.io/b/umarmusman/ISO27001_Compliance_Document_Templates.svg) - 架空のフィンテック企業向けのISO 27001:2022文書例。
 - [mr-r3b00t/iso27001-sample](https://github.com/mr-r3b00t/iso27001-sample) ![](https://shvyac.github.io/b/mr-r3b00t/iso27001-sample.svg) - 架空の組織向けのISMS例（Claudeで作成）。
 - [Hack23/ISMS-PUBLIC](https://github.com/Hack23/ISMS-PUBLIC) ![](https://shvyac.github.io/b/Hack23/ISMS-PUBLIC.svg) - 実在企業（Hack23 AB）が公開しているISMS文書一式。情報セキュリティ方針、リスク管理、事業継続、サプライヤー管理など。ISO 27001、NIST CSF、CIS Controls に対応付け。
+- [camachosystems/msp-security-qbr-template](https://github.com/camachosystems/msp-security-qbr-template) ![](https://shvyac.github.io/b/camachosystems/msp-security-qbr-template.svg) - 脆弱性スキャンと修復を ISO/IEC 27001:2022 附属書Aの管理策（A.5.9、A.8.8、A.8.9 を含む）に加え、CIS v8、NIST CSF 2.0、PCI DSS 4.0.1、NIS2 に対応付けた Markdown 形式の QBR 報告書テンプレートとコンプライアンス証拠チェックリスト。MIT ライセンス。
+- [camachosystems/compliance-evidence-tracker](https://github.com/camachosystems/compliance-evidence-tracker) ![](https://shvyac.github.io/b/camachosystems/compliance-evidence-tracker.svg) - 証拠データの各行を ISO/IEC 27001:2022 附属書A（A.5.9、A.5.22、A.5.36、A.8.8、A.8.9、A.8.19、A.8.32）やその他のフレームワークに対応付けた CSV 形式のコンプライアンス証拠管理表と四半期ごとの収集ガイド。MIT ライセンス。
 
 ## コンプライアンス・アズ・コード / OSCAL
 

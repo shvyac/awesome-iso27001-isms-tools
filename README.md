@@ -75,6 +75,8 @@ The requirement text must be obtained from the official publishers. URLs below w
 - [umarmusman/ISO27001_Compliance_Document_Templates](https://github.com/umarmusman/ISO27001_Compliance_Document_Templates) ![](https://shvyac.github.io/b/umarmusman/ISO27001_Compliance_Document_Templates.svg) - Example ISO 27001:2022 documents for a fictional FinTech company.
 - [mr-r3b00t/iso27001-sample](https://github.com/mr-r3b00t/iso27001-sample) ![](https://shvyac.github.io/b/mr-r3b00t/iso27001-sample.svg) - Example ISMS for a fictitious organisation, created with Claude.
 - [Hack23/ISMS-PUBLIC](https://github.com/Hack23/ISMS-PUBLIC) ![](https://shvyac.github.io/b/Hack23/ISMS-PUBLIC.svg) - Complete ISMS documentation published by a real company (Hack23 AB): information security policy, risk management, business continuity, supplier management, mapped to ISO 27001, NIST CSF and CIS Controls.
+- [camachosystems/msp-security-qbr-template](https://github.com/camachosystems/msp-security-qbr-template) ![](https://shvyac.github.io/b/camachosystems/msp-security-qbr-template.svg) - Markdown QBR report template and compliance evidence checklist mapping vulnerability scanning and remediation to ISO/IEC 27001:2022 Annex A controls (including A.5.9, A.8.8, A.8.9) plus CIS v8, NIST CSF 2.0, PCI DSS 4.0.1 and NIS2. MIT license.
+- [camachosystems/compliance-evidence-tracker](https://github.com/camachosystems/compliance-evidence-tracker) ![](https://shvyac.github.io/b/camachosystems/compliance-evidence-tracker.svg) - CSV compliance evidence tracker and quarterly collection guide mapping evidence rows to ISO/IEC 27001:2022 Annex A (A.5.9, A.5.22, A.5.36, A.8.8, A.8.9, A.8.19, A.8.32) and other frameworks. MIT license.
 
 ## Compliance as Code / OSCAL
 
